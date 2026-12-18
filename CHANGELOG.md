@@ -1,5 +1,7 @@
 # next
 
+- Allow hslua 2.4 and 2.5.
+
 # [0.3.0.0] -- 2025-07-06
 
 [0.3.0.0]: https://github.com/GaloisInc/oughta/releases/tag/v0.3.0.0
