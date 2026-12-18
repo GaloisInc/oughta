@@ -137,7 +137,7 @@ library
     containers,
     exceptions ^>= 0.10,
     file-embed ^>= 0.0.15,
-    hslua ^>= 2.3,
+    hslua ^>= { 2.3, 2.4, 2.5 },
     text ^>= { 2, 2.1 },
 
   exposed-modules:
